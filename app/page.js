@@ -63,7 +63,7 @@ export default function HomePage() {
     
     {/* HERO (KAPAK) BÖLÜMÜ */}
       <section className="bg-rose-50 py-24">
-        <div className="max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-2 gap-12 items-start
+        <div className="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-2 gap-12 items-start
          relative z-10">
           {/* Başlık */}
           <div className="text-left space-y-6">
