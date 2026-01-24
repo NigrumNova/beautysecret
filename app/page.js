@@ -63,7 +63,7 @@ export default function HomePage() {
     
     {/* HERO (KAPAK) BÖLÜMÜ */}
       <section className="bg-rose-50 py-24">
-        <div className="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-2 gap-12 items-start
+        <div className="max-w-7xl mx-auto px-6 grid grid-cols-1 sm:grid-cols-2 gap-12 items-start
          relative z-10">
           {/* Başlık */}
           <div className="text-left space-y-6">
@@ -76,7 +76,7 @@ export default function HomePage() {
           </p>
           {/* Randevu */}
           {/* Randevu Formu (Düzeltilmiş) */}
-          <div className="bg-cyan-500 p-6 rounded-3xl shadow-2xl border border-cyan-500/30 max-w-md mt-8 relative overflow-hidden group">
+          <div className="bg-cyan-500 p-6 rounded-3xl shadow-2xl border border-cyan-500/30 mt-8 relative overflow-hidden group w-full">
             
             {/* Arka Plan Süsü */}
             <div className="absolute top-0 right-0 w-32 h-32 bg-white/10 rounded-full blur-3xl -translate-y-1/2 translate-x-1/2"></div>
